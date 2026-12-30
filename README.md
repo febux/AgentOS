@@ -169,3 +169,5 @@ Works on the next session start.
 
 Phases 1–4 done, plus MCP integrations. The phase-by-phase history and
 acceptance runs: [docs/history.md](docs/history.md).
+
+Paperclip pilot 2026-12-30: e2e delivery test
