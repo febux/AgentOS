@@ -37,6 +37,17 @@ you → ticket on the board → hermes kanban dispatch
 The orchestrator never writes code. An artifact without evidence doesn't count
 as done. Both rules are enforced by scripts, not prompts.
 
+## Quick start
+
+```bash
+git clone https://github.com/febux/AgentOS.git
+./install.sh                 # run from your project's root: copies verify.py + the pre-commit hook
+python3 verify.py --selftest  # confirm the verifier runs on your machine
+```
+
+Full setup (worker profile, board, auto-dispatch) and the daily cycle:
+[docs/ops.md](docs/ops.md).
+
 ## Composition (minimal)
 
 | File | Role |
